@@ -166,20 +166,71 @@ window.LUMI_DATA.ARTICLES = [
 
 window.LUMI_DATA.POLICIES = {
   'mua-hang': {
-    title: 'Chính sách mua hàng (Bản mẫu)',
-    items: [
-      'Giá niêm yết trên website đã bao gồm thuế (mang tính minh họa cho bản demo LumiconceptVN).',
-      'Khách hàng có thể tự do lựa chọn sản phẩm theo danh mục, loại da và áp dụng mã ưu đãi demo LUMI10 để giảm 10%.',
-      'Lưu ý quan trọng: Hiện tại website chưa kết nối cổng thanh toán hay hệ thống xử lý đơn hàng thật. Mọi thao tác đặt hàng chỉ lưu bản xem trước trong trình duyệt (localStorage).'
+    title: 'Chính sách mua hàng — LUMICONCEPTVN',
+    sections: [
+      {
+        heading: '1. Đặt hàng',
+        items: [
+          'Trực tiếp tại lumiconceptvn.myharavan.com hoặc nhắn Fanpage, Zalo OA, Hotline.'
+        ]
+      },
+      {
+        heading: '2. Thanh toán',
+        items: [
+          'COD (khi nhận hàng), chuyển khoản ngân hàng hoặc ví điện tử tích hợp trên web.'
+        ]
+      },
+      {
+        heading: '3. Xác nhận & hủy đơn',
+        items: [
+          'Shop xác nhận trong 24 giờ; hỗ trợ đổi hoặc hủy miễn phí trước khi bàn giao vận chuyển.'
+        ]
+      },
+      {
+        heading: '4. Nhận & kiểm hàng',
+        items: [
+          'Đóng gói chống sốc cẩn thận; vui lòng quay video mở hộp liền mạch để được hỗ trợ 1 đổi 1 nếu vỡ hỏng, giao sai hoặc thiếu (theo chính sách đổi trả 7 ngày).'
+        ]
+      }
     ]
   },
   'van-chuyen': {
-    title: 'Chính sách vận chuyển & đổi trả (Bản mẫu)',
+    title: 'Chính sách đổi trả — LUMICONCEPTVN',
+    sections: [
+      {
+        heading: '1. Thời hạn',
+        items: [
+          'Trong vòng 7 ngày kể từ khi nhận hàng thành công (mở rộng 14 ngày cho trường hợp kích ứng da).'
+        ]
+      },
+      {
+        heading: '2. Các trường hợp áp dụng',
+        items: [
+          'Đổi mới / hoàn tiền miễn phí (shop chịu ship): Nứt vỡ, rò rỉ, hỏng vòi nhấn do vận chuyển; giao sai/thiếu sản phẩm; lỗi sản xuất hoặc cận hạn sử dụng.',
+          'Đổi mẫu khác (khách chịu ship): Đặt nhầm sản phẩm, yêu cầu còn nguyên seal, chưa mở nắp và nguyên vẹn bao bì.',
+          'Kích ứng da: Gửi ảnh tình trạng da và sản phẩm còn từ 70% dung tích trở lên để được hỗ trợ đổi dòng phù hợp hơn hoặc hoàn voucher/tiền.'
+        ]
+      },
+      {
+        heading: '3. Điều kiện & Ngoại lệ',
+        items: [
+          'Có video quay liền mạch lúc mở hộp để xử lý nhanh các lỗi vận chuyển, sai hoặc thiếu hàng.',
+          'Không áp dụng cho sản phẩm đã mở nắp/bóc seal (trừ lỗi sản xuất hoặc kích ứng), hư hỏng do bảo quản sai cách, quà tặng và hàng xả kho đã báo rõ.'
+        ]
+      },
+      {
+        heading: '4. Quy trình 3 bước',
+        ordered: true,
+        items: [
+          'Nhắn mã đơn + video/ảnh lỗi qua Fanpage, Zalo OA hoặc Hotline của LumiConceptVN.',
+          'Shop xác nhận phương án xử lý trong vòng 24 giờ.',
+          'Shipper thu hồi/giao đổi mới tận nơi, hoặc hoàn tiền trong 1–3 ngày làm việc sau khi shop nhận lại hàng.'
+        ]
+      }
+    ],
     items: [
       'Miễn phí vận chuyển dự kiến cho đơn hàng từ 499.000₫ trở lên.',
-      'Phí vận chuyển tiêu chuẩn minh họa: 30.000₫ cho đơn dưới 499.000₫.',
-      'Thời gian giao hàng dự kiến: 1–2 ngày tại nội thành TP.HCM & Hà Nội; 3–5 ngày với các tỉnh thành khác.',
-      'Chính sách đổi trả chính thức sẽ được cập nhật chi tiết khi LUMI CONCEPT VN vận hành thương mại điện tử.'
+      'Phí vận chuyển tiêu chuẩn minh họa: 30.000₫ cho đơn dưới 499.000₫.'
     ]
   },
   'bao-mat': {

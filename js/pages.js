@@ -791,6 +791,11 @@ window.LUMI_PAGES = (function () {
                 </button>
               </div>
 
+              <p style="margin-top:0.85rem;font-size:0.84rem;color:var(--lumi-navy);line-height:1.55;">
+                Đổi trả 7 ngày · Miễn phí 1 đổi 1 nếu vỡ hỏng khi giao · Hỗ trợ tư vấn da tận tâm.
+                <button type="button" class="text-link" style="font-size:0.8rem;margin-left:0.25rem;" data-action="open-policy" data-policy="van-chuyen">Xem chi tiết</button>
+              </p>
+
               <div class="notice-banner" style="margin-top:1.5rem;">
                 ${icons.info}
                 <span>Nội dung mô tả, thành phần và công dụng mang tính minh họa cho bản thiết kế website, không thay thế tư vấn da liễu hay cam kết kiểm nghiệm lâm sàng.</span>

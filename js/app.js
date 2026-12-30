@@ -384,12 +384,39 @@
         const key = trigger.getAttribute('data-policy');
         const pol = window.LUMI_DATA.POLICIES[key];
         if (!pol) break;
+        const bodyHtml = pol.sections
+          ? pol.sections
+              .map(
+                (sec) => `
+              <div style="margin-bottom:1.15rem;">
+                <h3 class="font-serif" style="font-size:1.08rem;color:var(--lumi-navy);margin-bottom:0.45rem;">${window.LUMI_UI.escapeHTML(sec.heading)}</h3>
+                ${
+                  sec.ordered
+                    ? `<ol class="step-list" style="margin:0;">${sec.items
+                        .map(
+                          (item, idx) =>
+                            `<li style="margin-bottom:0.5rem;"><span class="step-list__num">${idx + 1}</span><span>${window.LUMI_UI.escapeHTML(item)}</span></li>`
+                        )
+                        .join('')}</ol>`
+                    : `<ul class="check-list" style="margin:0;">${sec.items
+                        .map((item) => `<li>${window.LUMI_UI.escapeHTML(item)}</li>`)
+                        .join('')}</ul>`
+                }
+              </div>
+            `
+              )
+              .join('') +
+            (pol.items && pol.items.length
+              ? `<div style="margin-top:1.1rem;padding-top:0.9rem;border-top:1px solid var(--lumi-border);font-size:0.86rem;color:var(--lumi-muted);">${pol.items
+                  .map((i) => `<p style="margin-bottom:0.35rem;">• ${window.LUMI_UI.escapeHTML(i)}</p>`)
+                  .join('')}</div>`
+              : '')
+          : `<ul class="check-list">${pol.items.map((i) => `<li>${window.LUMI_UI.escapeHTML(i)}</li>`).join('')}</ul>`;
+
         openContentModal(`
           <span class="eyebrow">Thông tin LumiconceptVN</span>
-          <h2 class="font-serif" style="font-size:1.9rem;margin-bottom:1rem;">${window.LUMI_UI.escapeHTML(pol.title)}</h2>
-          <ul class="check-list">
-            ${pol.items.map((i) => `<li>${window.LUMI_UI.escapeHTML(i)}</li>`).join('')}
-          </ul>
+          <h2 class="font-serif" style="font-size:1.85rem;margin-bottom:1.1rem;">${window.LUMI_UI.escapeHTML(pol.title)}</h2>
+          ${bodyHtml}
         `);
         break;
       }
